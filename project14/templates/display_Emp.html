@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Employee Data</h1>
+        <table border="1">
+            <tr>
+                <th>Emp No</th>
+                <th>Emp Name</th>
+                <th>Job</th>
+                <th>MGR</th>
+                <th>Hiredata</th>
+                <th>Salary</th>
+                <th>COMM</th>
+                <th>Dept NO</th>
+            </tr>
+            {% for e in LEO %}
+            <tr>
+                <td>{{e.empno}}</td>
+                <td>{{e.empname}}</td>
+                <td>{{e.job}}</td>
+                <td>{{e.mgr}}</td>
+                <td>{{e.hiredate}}</td>
+                <td>{{e.salary}}</td>
+                <td>{{e.comm}}</td>
+                <td>{{e.deptno}}</td>
+                
+            </tr>
+            {% endfor %}
+        </table>
+</body>
+</html>
+
